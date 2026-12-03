@@ -15,6 +15,12 @@ Repositório com minha evolução nos estudos para me tornar analista de dados, 
  - `aula07_joins.sql` — INNER JOIN, LEFT JOIN e a pegadinha do COUNT
  - `aula08_subconsultas_cte.sql` — subconsultas (IN, NOT IN) e CTEs com WITH
  - `aula09_case_when.sql` — CASE WHEN, classificação em faixas e pivotagem com SUM(CASE)
+ 
+ 
+ 
+ 
+- `python/` — exercícios de Python
+ - `aula01_primeiros_passos.py` — print, variáveis e listas
 ## Ferramentas
 
 - SQL (SQLite)
