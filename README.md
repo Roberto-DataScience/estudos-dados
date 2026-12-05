@@ -17,7 +17,7 @@ Repositório com minha evolução nos estudos para me tornar analista de dados, 
   - `aula09_case_when.sql` — CASE WHEN, classificação em faixas e pivotagem com SUM(CASE)
 - `python/` — exercícios de Python
   - `aula01_primeiros_passos.py` — print, variáveis e listas
-
+  - `aula02_condicionais_loops.py` — if/elif/else, and/or, for, range e acumuladores
 ## Ferramentas
 
 - SQL (SQLite)
