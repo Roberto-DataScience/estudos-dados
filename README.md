@@ -18,6 +18,7 @@ Repositório com minha evolução nos estudos para me tornar analista de dados, 
 - `python/` — exercícios de Python
   - `aula01_primeiros_passos.py` — print, variáveis e listas
   - `aula02_condicionais_loops.py` — if/elif/else, and/or, for, range e acumuladores
+  - `aula03_dicionarios_funcoes.py` — dicionários, funções, list comprehension e "tabelas" em Python
 ## Ferramentas
 
 - SQL (SQLite)
