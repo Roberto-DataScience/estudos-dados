@@ -1,0 +1,16 @@
+id_produto,nome_produto,categoria,preco_tabela,custo
+1,Notebook Inspire 15,Computadores,3899.0,3100.0
+2,Notebook Gamer Raptor,Computadores,6499.0,5300.0
+3,Desktop Office Pro,Computadores,2999.0,2350.0
+4,Monitor 24 Full HD,Monitores,899.0,640.0
+5,Monitor 27 4K,Monitores,2199.0,1650.0
+6,Mouse Sem Fio,Periféricos,79.9,32.0
+7,Mouse Gamer RGB,Periféricos,189.9,85.0
+8,Teclado Mecânico,Periféricos,349.9,170.0
+9,Teclado e Mouse Combo,Periféricos,149.9,70.0
+10,Headset Gamer,Áudio,299.9,150.0
+11,Caixa de Som Bluetooth,Áudio,249.9,120.0
+12,Fone Bluetooth,Áudio,199.9,90.0
+13,Webcam Full HD,Acessórios,229.9,110.0
+14,Hub USB-C,Acessórios,159.9,60.0
+15,Suporte para Notebook,Acessórios,119.9,40.0

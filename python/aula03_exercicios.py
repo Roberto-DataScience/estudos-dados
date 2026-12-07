@@ -2,8 +2,6 @@
 # Python, Aula 3: dicionários, funções e list comprehension
 # =============================================
 # Dicionário: guarda pares chave: valor, entre chaves { }. Acessa pelo NOME da chave.
-# Lista de dicionários: cada dicionário é uma "linha" e cada chave é uma "coluna"
-#   -> é exatamente como uma tabela do SQL (e é a base do pandas!)
 # Função: bloco de código com nome, que recebe valores (parâmetros) e devolve um resultado (return)
 # List comprehension: cria uma lista nova numa linha só: [expressão for item in lista if condição]
 
