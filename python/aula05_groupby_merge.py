@@ -21,6 +21,7 @@ entregues = pedidos[pedidos["status"] == "Entregue"].copy()   # .copy() evita av
 # .str[:7] pega os 7 primeiros caracteres do texto, como o substr(data_pedido, 1, 7) do SQL
 entregues["mes"] = entregues["data_pedido"].str[:7]
 por_mes = entregues.groupby("mes").agg(
+    unidades=("quantidade", "sum"),
     faturamento=("total", "sum"),
     qtd_pedidos=("id_pedido", "count"),
     ticket_medio=("total", "mean"),
@@ -67,6 +68,17 @@ por_estado = entregues_cli.groupby("estado").agg(
 ).sort_values("faturamento", ascending=False)
 print("\n--- P7: faturamento por estado ---")
 print(por_estado.round(2))
+
+# Exercício 4.5 (P8): ticket médio por canal 
+entregues_cli = pd.merge(entregues, clientes, on="id_cliente", how="inner")
+por_canal = entregues_cli.groupby("canal").agg(
+    faturamento=("total", "sum"),
+    qtd_pedidos=("id_pedido", "count"),
+    ticket_medio=("total", "mean"),
+    qtd_clientes=("id_cliente", "nunique"),
+).sort_values("ticket_medio", ascending=False)
+print("\n--- P8: ticket médio por canal ---")
+print(por_canal.round(2))
 
 
 # Exercício 5 (P9): clientes cadastrados que nunca fizeram pedido
