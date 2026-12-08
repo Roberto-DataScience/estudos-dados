@@ -20,6 +20,7 @@ Repositório com minha evolução nos estudos para me tornar analista de dados, 
   - `aula02_condicionais_loops.py` — if/elif/else, and/or, for, range e acumuladores
   - `aula03_dicionarios_funcoes.py` — dicionários, funções, list comprehension e "tabelas" em Python
   - `aula04_pandas_intro.py` — pandas: read_csv, head, info, filtros, colunas calculadas, média e mediana
+  - `aula05_groupby_merge.py` — groupby, agg, merge, isin e pd.cut (perguntas do Mini-projeto 1 em pandas)
 ## Ferramentas
 
 - SQL (SQLite)
